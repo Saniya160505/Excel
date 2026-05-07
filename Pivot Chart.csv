@@ -1,0 +1,9 @@
+﻿Analyze which product generated the highest total sales using a pivot table.,,,,,,,Determine which city contributed the most to overall sales.,,,,,,,,What is the revenue split btw Gift Card and Credit Card,,
+,,,,,,,,,,,,,,,,,
+Row Labels,Sum of Total Sales,,,,,,,,,,Row Labels,Sum of Total Sales,,,,Row Labels,Sum of Total Sales
+Beverages,103200.263,,,,,,,,,,Berlin,100600.1313,,,, Cash,239200.2355
+Burgers,376999.8069,,,,,,,,,,Lisbon,241714.1157,,,, Credit Card,361715.0265
+Chicken Sandwiches,114641.695,,,,,,,,,,London,211201.0406,,,, Gift Card,168600.5972
+Fries,125674.2903,,,,,,,,,,Madrid,136200.2665,,,,Grand Total,769515.8592
+Sides & Other,48999.804,,,,,,,,,,Paris,79800.3051,,,,,
+Grand Total,769515.8592,,,,,,,,,,Grand Total,769515.8592,,,,,
